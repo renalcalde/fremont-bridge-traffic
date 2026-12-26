@@ -14,11 +14,11 @@ Insights and recommendations are provided based on the following questions:
 
 Link to the data source can be found [here](https://data.seattle.gov/Transportation/Fremont-Bridge-Combined-Bicycle-and-Scooter-Counte/65db-xm6k/about_data).
 
-The SQL queries that clean & analyzed the dataset can be found [here](fremont-bridge-traffic.sql).
-
 The PDF of the PowerPoint presentation can be found [here](docs/Fremont-Bridge-Traffic.pdf).
 
 Download the PowerPoint presentation [here](docs/Fremont-Bridge-Traffic.pptx).
+
+The SQL queries that clean & analyzed the dataset can be found [here](fremont-bridge-traffic.sql).
 
 ## Data Overview & Tools
 The data comes from the Seattle Department of Transportation's [Fremont Bridge - Combined Bicycle and Scooter Counter](https://data.seattle.gov/Transportation/Fremont-Bridge-Combined-Bicycle-and-Scooter-Counte/65db-xm6k/about_data), which contains 124K records. This analysis uses the version last updated on December 11, 2026; because the dataset is updated monthly, newer versions may produce different results.
