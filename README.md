@@ -62,7 +62,7 @@ On a daily average, 2,628 bikes and scooters cross the Fremont Bridge from 2012 
 <p align="center">
   <img src="img/yearly-trend-recent.png" alt="Yearly Trend: January to November, 2013-2026" width="900">
   <br>
-  <em>Note: Results were filtered for 2013-2025, using January to November.</em>
+  <em>Note: Results were filtered for 2013-2026, using January to November.</em>
 </p>
 
 ### West vs East:
@@ -77,7 +77,7 @@ On a daily average, 2,628 bikes and scooters cross the Fremont Bridge from 2012 
 <p align="center">
   <img src="img/yearly-trend-west-east.png" alt="Yearly Trend: West vs East" width="900">
   <br>
-  <em>Note: Results were filtered for 2013-2025, using January to November.</em>
+  <em>Note: Results were filtered for 2013-2026, using January to November.</em>
 </p>
 
 ## Recommendation
@@ -86,7 +86,7 @@ On a daily average, 2,628 bikes and scooters cross the Fremont Bridge from 2012 
 - From 2013 to 2026, there has been an **increase** in usage of the Fremont Bridge. Recent years show a upward trend, with 2026 showing a sharp increase (+20.51% YoY, Jan to Nov) from 2025. With this recent trend, it shows a possible increase in the upcoming year, 2027. Thus, **supporting an investment in the bridge’s infrastructure and maintenance**. If so, the west sidewalk was more frequently used than the east sidewalk overall, but east has been busier since 2025. Efforts should be focused on maintaining both sidewalks until this change is investigated.
 
 ## Limitations
-- 2012 & 2026 are incomplete data. 2013 only contains 3 months (October to December). 2025 only contains 11 months (January to November).
+- 2012 & 2026 are incomplete data. 2012 only contains 3 months (October to December). 2026 only contains 11 months (January to November).
   
 - As shown earlier, east sidewalk overtook west sidewalk in recent years. It’s unsure if this trend will continue to follow in 2027. Therefore, an investigation should be launched to figure out the explanation behind the recent change. During mid-2025, the counter was changed. This is one possible explanation behind +20.51% YoY shift, but not a sure guarantee.
 
@@ -118,5 +118,6 @@ fremont-bridge-traffic/
 │
 └── README.md                            # Project overview
 ```
+<br>
 
 *Completed December 2026*
